@@ -22,7 +22,7 @@
 
 - `plugins/proxy/mcp.json`: remote MCP server
 - `plugins/proxy/skills/ad-research/SKILL.md`: how to research ads across platforms
-- 12 playbook skills, each loading its method from Proxy with `get_playbook` ([what each delivers](https://useproxy.dev/playbooks?utm_source=github&utm_medium=readme&utm_campaign=cursor-plugin)): `competitor-ad-teardown`, `ad-script-writing`, `winning-product-research`, `product-validation`, `digital-offer-research`, `who-is-advertising`, `brand-ad-audit`, `ad-swipe-file`, `landing-page-teardown`, `holiday-ad-campaigns`, `competitor-ad-watch`, `creative-brief-contact-sheet`
+- 14 playbook skills, each loading its method from Proxy with `get_playbook` ([what each delivers](https://useproxy.dev/playbooks?utm_source=github&utm_medium=readme&utm_campaign=cursor-plugin)): `competitor-ad-teardown`, `ad-script-writing`, `winning-product-research`, `product-validation`, `digital-offer-research`, `who-is-advertising`, `brand-ad-audit`, `ad-swipe-file`, `landing-page-teardown`, `holiday-ad-campaigns`, `competitor-ad-watch`, `creative-brief-contact-sheet`, `competitor-ad-momentum`, `competitor-sale-calendar`
 
 ## Example prompts
 
